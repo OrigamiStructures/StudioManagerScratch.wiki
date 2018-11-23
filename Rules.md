@@ -16,6 +16,7 @@
   - In the case of a singleton, the Edition, Format, and Piece records are created, but are managed as if they don't exist. The user interacts with the Artwork directly as a Piece, with full disposition control. *There may be special disposition rules that effect singletons*
 
 ## Edition rules
+This is an edit. How is it managed by github?
 ## Format rules
 ## Piece rules
 ## Disposition rules
