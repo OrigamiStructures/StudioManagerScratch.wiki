@@ -19,3 +19,5 @@
 ## Format rules
 ## Piece rules
 ## Disposition rules
+## Images
+![Test](http://g.origamistructures.com/w_img/UserInterface.png)
