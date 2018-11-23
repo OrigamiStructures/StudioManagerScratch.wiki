@@ -1,0 +1,1 @@
+![ArtStack class diagram](http://g.origamistructures.com/w_img/ArtStackClassDiagram.png)
