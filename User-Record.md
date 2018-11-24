@@ -1,0 +1,1 @@
+We may need a switch that can turn on edit-logging for a user. This came up in a consideration of an artist manager who is working on records of an artist who is also a registered system user (and so, an editor of their own records).
