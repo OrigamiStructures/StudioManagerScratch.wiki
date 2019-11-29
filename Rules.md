@@ -17,6 +17,7 @@
 
 ## Edition rules
 This is an edit. How is it managed by github?
+Do we get notified?
 ## Format rules
 ## Piece rules
 ## Disposition rules
