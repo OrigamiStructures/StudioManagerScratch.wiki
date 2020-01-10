@@ -1,6 +1,7 @@
 # Version 1
 * Make CardFile Categories work as Permission sets for Manifests
    * in both whitelist and blacklist mode
+* User definable edition number sequences
 # Version 2
 * Collaboration with other artists
 * API access
