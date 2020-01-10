@@ -1,6 +1,9 @@
 # Version 1
+* Make CardFile Categories work as Permission sets for Manifests
+   * in both whitelist and blacklist mode
 # Version 2
 * Collaboration with other artists
 * API access
 * Posting to social media
 * Reusable permission patterns for artwork permission (to allow piece range, edition type, or format selection)
+* Make CardFile Categories 'dynamic'. Provide a spec and they will always return the matching records
