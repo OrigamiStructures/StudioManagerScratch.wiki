@@ -2,6 +2,10 @@ https://book.cakephp.org/4/en/tutorials-and-examples/cms/articles-controller.htm
 
 fails because the tags association has not been created in the model yet
 
+Here is where the information is included. There needs to be some mention of the expected failure without it or the section needs to be moved:
+
+https://book.cakephp.org/4/en/tutorials-and-examples/cms/tags-and-users.html#adding-tagging-to-articles
+
 -
 
 in firefox, the redirect after save always fails. The browser console says:
