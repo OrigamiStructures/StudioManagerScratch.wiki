@@ -10,6 +10,8 @@ Failed to enumerate localStorage for host http://localhost: [Exception... "Compo
 
 This error goes away if we use the cake server. So it is probably an apache config problem and might be solved with a vhost.
 
+And sure enough, if we go to safari and direct to localhost we get the same kind of 'dropped connection' error.
+
 - 
 
 The rules do not make sense:
